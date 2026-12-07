@@ -94,45 +94,12 @@ The projects below reflect work I have founded, led or directly developed. Their
 
 ## Open-source contributions & collaborations
 
-Alongside projects I have founded, I contribute engineering work to projects built by other teams. The examples below describe the specific work I submitted, with merged contributions separated from pull requests still under review.
+A selection of upstream engineering work and integration contributions.
 
-### [TandemLLM / TandemEngine](https://github.com/TandemLLM/TandemEngine) — inference engine & GPU kernels
-
-**Merged upstream contributions**
-
-- [PR #143 — GGUF quantisation coverage](https://github.com/TandemLLM/TandemEngine/pull/143): Expanded GGUF format support for Nemotron-H, including packed Triton row kernels for commonly used projection formats and safe load-time dequantisation for other tensor roles.
-- [PR #144 — Ada (SM89) Triton kernels](https://github.com/TandemLLM/TandemEngine/pull/144): Added an Ada-specific kernel path, architecture-aware dispatch and load-time capability checks.
-
-**Further work submitted upstream**
-
-- [PR #155 — Ada decode and verification optimisation](https://github.com/TandemLLM/TandemEngine/pull/155) is open. Its published RTX 4080 measurements report approximately 30% lower decode-step CUDA time and 58% lower verify-and-commit time on an LFM2.5-24B-A2B EXL3 workload.
-- [PR #160 — Ada prefill optimisation](https://github.com/TandemLLM/TandemEngine/pull/160) is open. It proposes slab GEMMs and a right-sized MoE grid; the PR reports 11–38% lower prefill time across the measured 1K–8K-token runs.
-
-### [Hermes Agent](https://github.com/NousResearch/hermes-agent) — Tameru catalogue integration
-
-I built and maintain [Tameru's Hermes integration](https://github.com/0xWhiteMage/hermes-tameru-plugin). I also worked with the Hermes maintainers to keep its official plugin-catalogue entry accurate and installable as the integration evolved.
-
-**Merged catalogue updates:** [v1.5.0 · PR #138238](https://github.com/NousResearch/hermes-agent/pull/138238) · [v1.6.0 · PR #149336](https://github.com/NousResearch/hermes-agent/pull/149336) · [v1.9.1 · PR #153033](https://github.com/NousResearch/hermes-agent/pull/153033)
-
-**Current update:** [PR #160516](https://github.com/NousResearch/hermes-agent/pull/160516) updates the catalogue to the plugin's separate v0.1.0 release line and is open.
-
-These contributions concern Tameru's integration and catalogue metadata, not development of Hermes Agent's core runtime.
-
-### [TensorFold](https://github.com/bertholomus/TensorFold) — DeepSeek-V4.1 systems work
-
-Two upstream pull requests are currently open:
-
-- [PR #64 — disk-backed conversation state](https://github.com/bertholomus/TensorFold/pull/64): Adds a path for DeepSeek-V4.1 tensor-parallel sessions to persist conversation and prompt state to disk across both ranks, rather than losing it when GPU prompt caches evict it.
-- [PR #68 — idle-aware RDMA proxy](https://github.com/bertholomus/TensorFold/pull/68): Adds a configurable idle nap to the RDMA proxy so it does not continuously busy-poll when the fabric is quiet, while retaining the active inference path.
-
-### [sparkDash](https://github.com/MiaAI-Lab/sparkDash) — SGLang monitoring
-
-[PR #53 — SGLang engine state and live throughput](https://github.com/MiaAI-Lab/sparkDash/pull/53) was merged on 19 August 2026. I added load probing through SGLang's `/v1/loads` and `/get_load` endpoints so the dashboard can show active requests and keep generation throughput visible while inference is running.
-
-### [OpenBMB](https://github.com/OpenBMB) — MiniCPM5 field experiment
-
-Ahead of the MiniCPM5 release, I worked with early access to MiniCPM5-2B-0822 to explore practical on-device use cases. The [field guide](https://0xwhitemage.github.io/MiniCPM5-2B-0822-Exp) contains 100 single-file, offline-first mobile UI proofs generated with the model, each with an auditable build record and automated smoke-test results. This was an applied model experiment, not a contribution to the MiniCPM5 model itself.
-
+| Project | Contributions |
+|---|---|
+| [TandemLLM / TandemEngine](https://github.com/TandemLLM/TandemEngine) | **Merged:** [#143](https://github.com/TandemLLM/TandemEngine/pull/143) — GGUF quantisation coverage and Triton kernels; [#144](https://github.com/TandemLLM/TandemEngine/pull/144) — Ada (SM89) kernels and architecture-aware dispatch. **Open:** [#155](https://github.com/TandemLLM/TandemEngine/pull/155) — Ada decode and verification optimisation; [#160](https://github.com/TandemLLM/TandemEngine/pull/160) — Ada prefill optimisation. |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Built and maintain the [Tameru Hermes integration](https://github.com/0xWhiteMage/hermes-tameru-plugin). **Merged catalogue updates:** [#138238](https://github.com/NousResearch/hermes-agent/pull/138238) (v1.5.0), [#149336](https://github.com/NousResearch/hermes-agent/pull/149336) (v1.6.0), [#153033](https://github.com/NousResearch/hermes-agent/pull/153033) (v1.9.1). **Open:** [#160516](https://github.com/NousResearch/hermes-agent/pull/160516) — updates the catalogue to the plugin's separate v0.1.0 release line. These are integration and catalogue contributions, not changes to Hermes Agent's core runtime. |
 ---
 
 ## Current interests
