@@ -1,7 +1,7 @@
 # thewhitemage.
 
 <p align="center">
-  <strong>Independent builder · Local AI · Model efficiency · Creative technology</strong>
+  <strong>Founder & builder · Local AI · Model efficiency · Creative technology</strong>
   <br>
   Designer and animator by training. Building systems that make capable AI more efficient, practical and accessible on hardware people can own.
 </p>
@@ -21,7 +21,7 @@ I work across the AI stack — from model weights and quantisation to inference 
 
 My interests lie in getting more out of less: preserving model capability at lower precision, making inference faster on accessible hardware, and building systems that let AI agents work more effectively.
 
-I'm currently building **Kearuga Labs**, an independent AI studio exploring local AI infrastructure, model optimisation and creative technology.
+I'm currently building **Kearuga Labs**, an AI studio exploring local AI infrastructure, model optimisation and creative technology.
 
 My background in design and animation shapes how I approach engineering. I enjoy connecting disciplines, questioning established approaches and building things that are useful beyond the experiment itself.
 
@@ -29,7 +29,7 @@ My background in design and animation shapes how I approach engineering. I enjoy
 
 ---
 
-## Flagship independent project
+## Flagship project
 
 <p align="center">
   <a href="https://github.com/0xWhiteMage/tameru-compaction-system">
@@ -41,7 +41,7 @@ My background in design and animation shapes how I approach engineering. I enjoy
 
 **Deterministic, query-aware context compaction for long-running AI agents. Local, fail-open and recoverable.**
 
-Tameru is my largest independent project: a context engineering system built around a simple idea — agents should retain the information that matters without repeatedly carrying every line of tool output through their context window.
+I founded Tameru and continue to lead its direction and development. It is the largest project I have founded to date, built in the open with contributions, testing, feedback and research from the wider community. The project recognises contributors and security reporters in its changelog, and its repository documents the work, decisions and acknowledgements behind each release.
 
 Rather than relying on a model to rewrite history, Tameru's default path selects useful source spans against the task at hand. The result is auditable, reproducible and recoverable.
 
@@ -73,7 +73,9 @@ On the project's published 16-task comparison corpus, the website reports 80.2% 
 
 ---
 
-## Other independent work
+## More projects I've built and helped develop
+
+The projects below reflect work I have founded, led or directly developed. Their scope and contributors vary; each repository contains its own technical history, acknowledgements and attribution.
 
 ### Models & local inference
 
